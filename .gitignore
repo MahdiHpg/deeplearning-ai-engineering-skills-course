@@ -1,0 +1,17 @@
+# Agent & Personal Rules (Confidential)
+AGENTS.md
+CLAUDE.md
+.cursorrules
+.env
+.env.*
+
+# Build & Temporary Artifacts
+__pycache__/
+*.pyc
+.active_pdf.txt
+temp_*.pdf
+*.log
+
+# Large generated outputs (distributed via GitHub Releases)
+AI-Engineering-Skills-Map-FA.pdf
+book.html
