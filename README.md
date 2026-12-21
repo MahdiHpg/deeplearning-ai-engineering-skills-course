@@ -2,10 +2,10 @@
 
 ترجمه، تشریح فنی و بومی‌سازی کامل **AI Engineering Skills Map** از **Andrew Ng و تیم DeepLearning.AI** (آخرین به‌روزرسانی منبع: ۲۶ شهریور ۱۴۰۵ / ۱۷ سپتامبر ۲۰۲۶).
 
-این کتابچه در **۱۱۲ صفحه**، هر **۴ ستون اصلی** و **۲۰ مهارت کلیدی** مهندسی هوش مصنوعی مدرن را با مثال‌های واقعی، دیاگرام‌های راست‌به‌چپ، راهنمای اجرای رایگان و محلی با **Ollama** (`http://localhost:11434/v1`) و تمرین‌های دارای پاسخ تشریحی پوشش می‌دهد.
+این کتابچه در **۱۱۲ صفحه**، هر **۴ ستون اصلی** و **۲۰ مهارت کلیدی** مهندسی هوش مصنوعی مدرن را با لحنی صمیمی و کاربردی، مثال‌های واقعی، دیاگرام‌های راست‌به‌چپ، راهنمای اجرای رایگان و محلی با **Ollama** (`http://localhost:11434/v1`) و تمرین‌های دارای پاسخ تشریحی در اختیارت می‌گذارد.
 
 - **منبع اصلی:** [DeepLearning.AI — AI Engineering Skills Map](https://www.deeplearning.ai/resources/ai-engineering-skills)
-- **دانلود مستقیم نسخه PDF:** به بخش **[Releases](https://github.com/MahdiHpg/deeplearning-ai-engineering-skills-course/releases)** مراجعه کنید.
+- **دانلود مستقیم نسخه PDF:** به بخش **[Releases](https://github.com/MahdiHpg/deeplearning-ai-engineering-skills-course/releases)** سر بزن.
 
 ---
 
@@ -35,5 +35,5 @@ python scripts/add_bookmarks.py
 
 ---
 
-تنظیم و گردآوری فارسی: **مهدی حیدرپور** ([mahdi-hp.ir](https://mahdi-hp.ir/))  
+تنظیم و گردآوری فارسی: **مهدی حیدرپور** — [mahdi-hp.ir](https://mahdi-hp.ir/)  
 تاریخ انتشار: **شنبه ۷ آذر ۱۴۰۵ — ۲۸ نوامبر ۲۰۲۶ (28 November 2026)**
